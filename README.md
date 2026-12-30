@@ -1,4 +1,4 @@
-# Suara Klon Lokal — adaLOCAL
+# VoxCPM — adaLOCAL
 
 Klon suaramu **sekali**, lalu buat narasi sepanjang apa pun **di komputermu sendiri** — tanpa kredit per huruf, tanpa
 mengirim suara ke mana pun. Mesinnya [VoxCPM2](https://github.com/OpenBMB/VoxCPM) (OpenBMB, Apache-2.0, 30 bahasa termasuk
@@ -34,4 +34,4 @@ Klon suara orang lain **hanya dengan izin orangnya**. Jangan memakai suara klon 
 | `adacode.json` | manifes katalog (venv, PyTorch cu128, voxcpm 2.0.3, unduh model ModelScope tahan putus, MCP) |
 | `adalocal_mcp.py` | pembungkus: MCP stdio, server latar 127.0.0.1:7862, CLI |
 | `unduh_model.py` | pengunduh model yang menyambung otomatis |
-| `suara-klon.png`, `gambar.jpg` | ikon & gambar kartu |
+| `voxcpm.png`, `gambar.jpg` | ikon & gambar kartu |

@@ -1,4 +1,4 @@
-"""Suara Klon Lokal (VoxCPM2) — pembungkus adaLOCAL: server MCP stdio, server latar (model tetap termuat), dan CLI.
+"""VoxCPM — pembungkus adaLOCAL: server MCP stdio, server latar (model tetap termuat), dan CLI.
 
   python adalocal_mcp.py <folder_kerja>                      server MCP stdio (dipanggil adaCODE App / adaGENTIC)
   python adalocal_mcp.py --server                            server latar 127.0.0.1:7862 (tombol JALANKAN) — model dimuat SEKALI
@@ -124,7 +124,7 @@ def server_latar():
             except Exception as e:  # noqa: BLE001
                 self._kirim(500, {"galat": str(e)[:300]})
 
-    print(f"Suara Klon Lokal siap di 127.0.0.1:{PORT} (model termuat).", flush=True)
+    print(f"VoxCPM siap di 127.0.0.1:{PORT} (model termuat).", flush=True)
     ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()
 
 
